@@ -13,7 +13,7 @@ La plantilla del documento que entregas está un nivel arriba: `../semana3-READM
 
 ## El menú
 
-| Feature | Qué pide | Archivos que toca | Medido en el ensayo (12-sep, `gpt-5-mini`) |
+| Feature | Qué pide | Archivos que toca | Medido en el ensayo (12-sep, `gpt-5-mini`; retirado el 19-oct, tú usas `gpt-6-luna`) |
 |---|---|---|---|
 | `search` | `GET /tasks/search?q=`: buscar por título, 400 si `q` falta, orden alfabético | `TaskService`, `TaskController` + 2 clases de test nuevas | 23.7 créditos, 15 min (Windows), 4 métodos de test, 14/14 en `verificar.ps1` |
 | `assignee` | `PATCH /tasks/{id}/assignee`: cambiar el responsable; 404, 422 si la tarea está `DONE`, 400 si el cuerpo no sirve | DTO nuevo, `TaskService`, `TaskController` + 2 clases de test nuevas | 11.0 créditos, 3 min 40 s (Mac), 6 métodos de test, 16/16 en `verificar.ps1` |

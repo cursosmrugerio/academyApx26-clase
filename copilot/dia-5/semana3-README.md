@@ -30,7 +30,7 @@
 | Paso | Qué hice | Evidencia |
 |---|---|---|
 | Rama y spec | `git switch -c feature/<feature>` y copié la spec a `specs/` | `git log --oneline main..feature/<feature>` (antes del merge) |
-| Implementación | `copilot -p "/crear-endpoint-taskflow …"` con `gpt-5-mini` | `semana3/sesion-implementacion.md` (tiene la línea `Skill "crear-endpoint-taskflow" loaded successfully`) |
+| Implementación | `copilot -p "/crear-endpoint-taskflow …"` con `gpt-6-luna` | `semana3/sesion-implementacion.md` (tiene la línea `Skill "crear-endpoint-taskflow" loaded successfully`) |
 | Revisión | agente `revisor` sobre `semana3/proyecto-final.diff` | `semana3/revision.md` (termina con `Veredicto:`) |
 | Tests | `mvn test` en verde | `<pega el total de la línea Tests run del PF-7>` |
 | Comprobación REST | `verificar.ps1` con `casos-<feature>.ps1` | sección 5 de este documento |
